@@ -1,5 +1,22 @@
 # prbot
 
+> [!IMPORTANT]
+> **Deprecated.** This tool is now part of
+> [quorum](https://github.com/yungweng/quorum), which merges
+> `pr-codex-review`, `babysit` and `prbot` into a single binary.
+>
+> ```bash
+> brew install yungweng/tap/quorum
+> ```
+>
+> `prbot` becomes `quorum`. Your existing config, state and launchd agent
+> are picked up automatically, and `quorum install` unloads the old agent so the
+> two cannot race.
+>
+> Behaviour is unchanged. What carried over and what deliberately did not is
+> recorded in [PARITY.md](https://github.com/yungweng/quorum/blob/main/PARITY.md).
+> This repository is archived and kept for reference.
+
 Watches GitHub for pull requests that request your review and runs
 [`pr-codex-review`](https://github.com/yungweng/pr-codex-review) on each one
 automatically. Runs entirely on your own machine, no server and no webhook
